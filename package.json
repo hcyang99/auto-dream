@@ -1,0 +1,34 @@
+{
+  "name": "auto-dream-opencode",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Durable YAML memory and SQLite search for OpenCode V2",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "opencode.jsonc"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "check": "bun run typecheck && bun test"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.4.4",
+    "effect": "^4.1.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.6.7",
+    "@types/bun": "^1.3.3",
+    "effect": "4.1.0",
+    "typescript": "^5.9.3"
+  }
+}
